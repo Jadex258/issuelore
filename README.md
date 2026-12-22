@@ -2,6 +2,8 @@
 
 Investigate the pull requests, attempts and rules around a public GitHub issue.
 
+**Live app:** [issuelore.vercel.app](https://issuelore.vercel.app)
+
 Paste one public GitHub issue URL and get an evidence-linked page: the pull
 requests that reference it, whether they were merged, closed or are still open,
 what kind of change each one makes, a condensed history, and the repository's
@@ -65,12 +67,15 @@ per hour per IP applies; the app shows what it used and what remains.
 ## Status
 
 Early. The investigation workflow runs in the browser against the public GitHub
-API. No hosted deployment exists yet.
+API and is deployed as a static site on Vercel Hobby at
+[issuelore.vercel.app](https://issuelore.vercel.app).
 
 ## Release
 
-`pnpm build` produces a static `dist/`. See `RELEASING.md` for the verification
-gate, hosting requirements and versioning, and `CHANGELOG.md` for what changed.
+`pnpm build` produces a static `dist/` (`packages/web/dist`). GitHub Actions runs
+the `verify` job on pull requests and `main`. See `RELEASING.md` for the
+verification gate, hosting, versioning and the release process, and
+`CHANGELOG.md` for what changed.
 
 ## License
 

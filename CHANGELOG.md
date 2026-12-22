@@ -1,9 +1,11 @@
 # Changelog
 
 Notable changes are recorded here. The format follows Keep a Changelog and the
-project uses Semantic Versioning. No version has been released.
+project uses Semantic Versioning.
 
-## [Unreleased]
+## [0.1.0]
+
+Version 0.1.0 notes.
 
 ### Added
 
