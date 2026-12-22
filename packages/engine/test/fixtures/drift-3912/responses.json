@@ -1,0 +1,342 @@
+[
+  {
+    "path": "/repos/simolus3/drift",
+    "body": {
+      "full_name": "simolus3/drift",
+      "html_url": "https://github.com/simolus3/drift",
+      "description": "Reactive persistence for Dart and Flutter",
+      "stargazers_count": 2900,
+      "forks_count": 500,
+      "open_issues_count": 120,
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "pushed_at": "2026-12-20T00:00:00Z",
+      "license": { "spdx_id": "MIT" },
+      "owner": { "type": "Organization" }
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/issues/3912",
+    "body": {
+      "number": 3912,
+      "title": "sqlparser: nested SELECT with alias rejected",
+      "state": "open",
+      "state_reason": null,
+      "labels": [{ "name": "parser" }, { "name": "bug" }],
+      "user": { "login": "maintainer-a" },
+      "author_association": "MEMBER",
+      "created_at": "2025-09-14T00:00:00Z",
+      "updated_at": "2026-12-20T00:00:00Z",
+      "closed_at": null,
+      "comments": 3,
+      "html_url": "https://github.com/simolus3/drift/issues/3912",
+      "locked": false
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/issues/3912/timeline",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "event": "cross-referenced",
+        "created_at": "2025-10-02T00:00:00Z",
+        "actor": { "login": "contributor-a" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/simolus3/drift",
+            "number": 3926,
+            "title": "Attempt: parser rewrite",
+            "state": "closed",
+            "html_url": "https://github.com/simolus3/drift/pull/3926",
+            "pull_request": {
+              "merged_at": null,
+              "html_url": "https://github.com/simolus3/drift/pull/3926"
+            },
+            "draft": false,
+            "closed_at": "2025-11-02T00:00:00Z",
+            "created_at": "2025-09-20T00:00:00Z",
+            "user": { "login": "contributor-a" }
+          }
+        }
+      },
+      {
+        "event": "assigned",
+        "created_at": "2025-11-10T00:00:00Z",
+        "actor": { "login": "maintainer-a" },
+        "assignee": { "login": "contributor-b" }
+      },
+      {
+        "event": "commented",
+        "created_at": "2025-12-01T00:00:00Z",
+        "actor": { "login": "maintainer-a" },
+        "body": "The parser change needs to keep the existing token stream. Please open a PR against main.",
+        "author_association": "MEMBER",
+        "html_url": "https://github.com/simolus3/drift/issues/3912#issuecomment-1"
+      },
+      {
+        "event": "cross-referenced",
+        "created_at": "2026-12-08T00:00:00Z",
+        "actor": { "login": "contributor-c" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/simolus3/drift",
+            "number": 3940,
+            "title": "Fix nested select alias",
+            "state": "closed",
+            "html_url": "https://github.com/simolus3/drift/pull/3940",
+            "pull_request": {
+              "merged_at": "2026-12-09T09:15:23Z",
+              "html_url": "https://github.com/simolus3/drift/pull/3940"
+            },
+            "draft": false,
+            "closed_at": "2026-12-09T09:15:23Z",
+            "created_at": "2026-12-01T00:00:00Z",
+            "user": { "login": "contributor-c" }
+          }
+        }
+      },
+      {
+        "event": "cross-referenced",
+        "created_at": "2026-12-12T00:00:00Z",
+        "actor": { "login": "contributor-d" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/simolus3/drift",
+            "number": 3943,
+            "title": "docs: parser notes",
+            "state": "closed",
+            "html_url": "https://github.com/simolus3/drift/pull/3943",
+            "pull_request": {
+              "merged_at": "2026-12-13T00:00:00Z",
+              "html_url": "https://github.com/simolus3/drift/pull/3943"
+            },
+            "draft": false,
+            "closed_at": "2026-12-13T00:00:00Z",
+            "created_at": "2026-12-10T00:00:00Z",
+            "user": { "login": "contributor-d" }
+          }
+        }
+      },
+      {
+        "event": "cross-referenced",
+        "created_at": "2026-12-19T00:00:00Z",
+        "actor": { "login": "contributor-e" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/simolus3/drift",
+            "number": 3946,
+            "title": "Handle alias in subquery",
+            "state": "closed",
+            "html_url": "https://github.com/simolus3/drift/pull/3946",
+            "pull_request": {
+              "merged_at": "2026-12-20T00:00:00Z",
+              "html_url": "https://github.com/simolus3/drift/pull/3946"
+            },
+            "draft": false,
+            "closed_at": "2026-12-20T00:00:00Z",
+            "created_at": "2026-12-15T00:00:00Z",
+            "user": { "login": "contributor-e" }
+          }
+        }
+      },
+      {
+        "event": "cross-referenced",
+        "created_at": "2026-12-20T01:00:00Z",
+        "actor": { "login": "contributor-f" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/simolus3/drift",
+            "number": 3949,
+            "title": "Experimental parser change",
+            "state": "closed",
+            "html_url": "https://github.com/simolus3/drift/pull/3949",
+            "pull_request": {
+              "merged_at": null,
+              "html_url": "https://github.com/simolus3/drift/pull/3949"
+            },
+            "draft": false,
+            "closed_at": "2026-12-20T02:00:00Z",
+            "created_at": "2026-12-18T00:00:00Z",
+            "user": { "login": "contributor-f" }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3926",
+    "body": {
+      "number": 3926,
+      "title": "Attempt: parser rewrite",
+      "state": "closed",
+      "merged_at": null,
+      "closed_at": "2025-11-02T00:00:00Z",
+      "created_at": "2025-09-20T00:00:00Z",
+      "html_url": "https://github.com/simolus3/drift/pull/3926",
+      "user": { "login": "contributor-a" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3926/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "lib/src/parser.dart",
+        "status": "modified",
+        "additions": 10,
+        "deletions": 2,
+        "changes": 12
+      }
+    ]
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3940",
+    "body": {
+      "number": 3940,
+      "title": "Fix nested select alias",
+      "state": "closed",
+      "merged_at": "2026-12-09T09:15:23Z",
+      "closed_at": "2026-12-09T09:15:23Z",
+      "created_at": "2026-12-01T00:00:00Z",
+      "html_url": "https://github.com/simolus3/drift/pull/3940",
+      "user": { "login": "contributor-c" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3940/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "lib/src/parser.dart",
+        "status": "modified",
+        "additions": 30,
+        "deletions": 4,
+        "changes": 34
+      },
+      {
+        "filename": "lib/src/token.dart",
+        "status": "modified",
+        "additions": 2,
+        "deletions": 1,
+        "changes": 3
+      },
+      {
+        "filename": "test/parser_test.dart",
+        "status": "modified",
+        "additions": 20,
+        "deletions": 0,
+        "changes": 20
+      }
+    ]
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3943",
+    "body": {
+      "number": 3943,
+      "title": "docs: parser notes",
+      "state": "closed",
+      "merged_at": "2026-12-13T00:00:00Z",
+      "closed_at": "2026-12-13T00:00:00Z",
+      "created_at": "2026-12-10T00:00:00Z",
+      "html_url": "https://github.com/simolus3/drift/pull/3943",
+      "user": { "login": "contributor-d" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3943/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "docs/parser.md",
+        "status": "modified",
+        "additions": 10,
+        "deletions": 0,
+        "changes": 10
+      }
+    ]
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3946",
+    "body": {
+      "number": 3946,
+      "title": "Handle alias in subquery",
+      "state": "closed",
+      "merged_at": "2026-12-20T00:00:00Z",
+      "closed_at": "2026-12-20T00:00:00Z",
+      "created_at": "2026-12-15T00:00:00Z",
+      "html_url": "https://github.com/simolus3/drift/pull/3946",
+      "user": { "login": "contributor-e" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3946/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "lib/src/parser.dart",
+        "status": "modified",
+        "additions": 7,
+        "deletions": 1,
+        "changes": 8
+      }
+    ]
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3949",
+    "body": {
+      "number": 3949,
+      "title": "Experimental parser change",
+      "state": "closed",
+      "merged_at": null,
+      "closed_at": "2026-12-20T02:00:00Z",
+      "created_at": "2026-12-18T00:00:00Z",
+      "html_url": "https://github.com/simolus3/drift/pull/3949",
+      "user": { "login": "contributor-f" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/pulls/3949/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "lib/src/experimental.dart",
+        "status": "added",
+        "additions": 100,
+        "deletions": 0,
+        "changes": 100
+      }
+    ]
+  },
+  {
+    "path": "/repos/simolus3/drift/community/profile",
+    "body": {
+      "files": {
+        "contributing": {
+          "html_url": "https://github.com/simolus3/drift/blob/main/CONTRIBUTING.md"
+        },
+        "pull_request_template": null
+      }
+    }
+  },
+  {
+    "path": "/repos/simolus3/drift/contents/CONTRIBUTING.md",
+    "query": { "ref": "main" },
+    "rawBody": "# Contributing\n\nRun `dart test` and `dart format` before opening a pull request.\n\nUse `dart analyze` too.\n"
+  },
+  {
+    "path": "/search/issues",
+    "query": { "q": "repo:simolus3/drift type:pr is:merged merged:>=2026-09-22" },
+    "body": { "total_count": 42, "incomplete_results": false, "items": [] }
+  }
+]

@@ -1,0 +1,194 @@
+[
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image",
+    "body": {
+      "full_name": "Baseflow/flutter_cached_network_image",
+      "html_url": "https://github.com/Baseflow/flutter_cached_network_image",
+      "description": "Flutter library to load and cache network images",
+      "stargazers_count": 2595,
+      "forks_count": 700,
+      "open_issues_count": 40,
+      "default_branch": "main",
+      "archived": false,
+      "has_issues": true,
+      "pushed_at": "2026-12-16T12:28:57Z",
+      "license": { "spdx_id": "MIT" },
+      "owner": { "type": "Organization" }
+    }
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/issues/1069",
+    "body": {
+      "number": 1069,
+      "title": "[web] memCacheWidth/memCacheHeight are ignored in the default HtmlImage mode",
+      "state": "open",
+      "state_reason": null,
+      "labels": [{ "name": "platform: web" }],
+      "user": { "login": "reporter-a" },
+      "author_association": "NONE",
+      "created_at": "2026-11-14T17:53:57Z",
+      "updated_at": "2026-12-20T00:00:00Z",
+      "closed_at": null,
+      "comments": 1,
+      "html_url": "https://github.com/Baseflow/flutter_cached_network_image/issues/1069",
+      "locked": false
+    }
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/issues/1069/timeline",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "event": "cross-referenced",
+        "created_at": "2026-12-09T19:34:15Z",
+        "actor": { "login": "contributor-a" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/Baseflow/flutter_cached_network_image",
+            "number": 1074,
+            "title": "fix: skip the fade-in for images read from the disk cache",
+            "state": "open",
+            "html_url": "https://github.com/Baseflow/flutter_cached_network_image/pull/1074",
+            "pull_request": {
+              "merged_at": null,
+              "html_url": "https://github.com/Baseflow/flutter_cached_network_image/pull/1074"
+            },
+            "draft": false,
+            "closed_at": null,
+            "created_at": "2026-12-09T00:00:00Z",
+            "user": { "login": "contributor-a" }
+          }
+        }
+      },
+      {
+        "event": "cross-referenced",
+        "created_at": "2026-12-12T13:04:14Z",
+        "actor": { "login": "contributor-b" },
+        "source": {
+          "type": "issue",
+          "issue": {
+            "repository_url": "https://api.github.com/repos/Baseflow/flutter_cached_network_image",
+            "number": 1075,
+            "title": "docs: show how to limit decoded image size on Flutter web",
+            "state": "open",
+            "html_url": "https://github.com/Baseflow/flutter_cached_network_image/pull/1075",
+            "pull_request": {
+              "merged_at": null,
+              "html_url": "https://github.com/Baseflow/flutter_cached_network_image/pull/1075"
+            },
+            "draft": false,
+            "closed_at": null,
+            "created_at": "2026-12-12T00:00:00Z",
+            "user": { "login": "contributor-b" }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/pulls/1074",
+    "body": {
+      "number": 1074,
+      "title": "fix: skip the fade-in for images read from the disk cache",
+      "state": "open",
+      "merged_at": null,
+      "closed_at": null,
+      "created_at": "2026-12-09T00:00:00Z",
+      "html_url": "https://github.com/Baseflow/flutter_cached_network_image/pull/1074",
+      "user": { "login": "contributor-a" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/pulls/1074/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "cached_network_image/lib/src/image_provider/_image_loader.dart",
+        "status": "modified",
+        "additions": 4,
+        "deletions": 4,
+        "changes": 8
+      }
+    ]
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/pulls/1075",
+    "body": {
+      "number": 1075,
+      "title": "docs: show how to limit decoded image size on Flutter web",
+      "state": "open",
+      "merged_at": null,
+      "closed_at": null,
+      "created_at": "2026-12-12T00:00:00Z",
+      "html_url": "https://github.com/Baseflow/flutter_cached_network_image/pull/1075",
+      "user": { "login": "contributor-b" },
+      "draft": false
+    }
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/pulls/1075/files",
+    "query": { "page": "1" },
+    "body": [
+      {
+        "filename": "README.md",
+        "status": "modified",
+        "additions": 28,
+        "deletions": 1,
+        "changes": 29
+      },
+      {
+        "filename": "cached_network_image/CHANGELOG.md",
+        "status": "modified",
+        "additions": 4,
+        "deletions": 0,
+        "changes": 4
+      },
+      {
+        "filename": "cached_network_image/README.md",
+        "status": "modified",
+        "additions": 28,
+        "deletions": 1,
+        "changes": 29
+      },
+      {
+        "filename": "cached_network_image/pubspec.yaml",
+        "status": "modified",
+        "additions": 1,
+        "deletions": 1,
+        "changes": 2
+      }
+    ]
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/community/profile",
+    "body": {
+      "files": {
+        "contributing": {
+          "html_url": "https://github.com/Baseflow/flutter_cached_network_image/blob/main/cached_network_image/CONTRIBUTING.md"
+        },
+        "pull_request_template": {
+          "html_url": "https://github.com/Baseflow/flutter_cached_network_image/blob/main/.github/PULL_REQUEST_TEMPLATE.md"
+        }
+      }
+    }
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/contents/cached_network_image/CONTRIBUTING.md",
+    "query": { "ref": "main" },
+    "rawBody": "# Contributing\n\nRun `flutter test` and `dart format` on the files you changed.\n"
+  },
+  {
+    "path": "/repos/Baseflow/flutter_cached_network_image/contents/.github/PULL_REQUEST_TEMPLATE.md",
+    "query": { "ref": "main" },
+    "rawBody": "### What kind of change does this PR introduce?\n\n### Checklist\n\n- [ ] All projects build\n"
+  },
+  {
+    "path": "/search/issues",
+    "query": {
+      "q": "repo:Baseflow/flutter_cached_network_image type:pr is:merged merged:>=2026-09-22"
+    },
+    "body": { "total_count": 3, "incomplete_results": false, "items": [] }
+  }
+]
