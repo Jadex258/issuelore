@@ -3,7 +3,9 @@
 Notable changes are recorded here. The format follows Keep a Changelog and the
 project uses Semantic Versioning. No version has been released.
 
-## [Unreleased]
+## [0.1.0] - Unreleased
+
+The first version notes. No tag or GitHub release exists yet.
 
 ### Added
 
