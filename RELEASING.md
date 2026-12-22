@@ -1,8 +1,7 @@
 # Releasing
 
 This is the release procedure for Issuelore. It describes what exists now. A
-static production site is deployed at <https://issuelore.vercel.app>. No GitHub
-release or tag has been created.
+static production site is deployed at <https://issuelore.vercel.app>.
 
 ## Versioning
 
@@ -14,8 +13,7 @@ Issuelore uses Semantic Versioning.
   implementation version recorded in reports (`engineVersion`, `0.1.0`) and the
   saved-report schema (`schemaVersion`, `1`). Changing the application version
   does not change the schema version; only a saved-report format change does.
-- No Git tag or GitHub release exists. The first version notes are under
-  `0.1.0` in the changelog, marked unreleased.
+- Tag and release creation follow the checklist below.
 - Do not tag or publish until the owner approves the release version and notes.
 
 ## Requirements

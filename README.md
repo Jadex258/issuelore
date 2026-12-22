@@ -68,8 +68,7 @@ per hour per IP applies; the app shows what it used and what remains.
 
 Early. The investigation workflow runs in the browser against the public GitHub
 API and is deployed as a static site on Vercel Hobby at
-[issuelore.vercel.app](https://issuelore.vercel.app). There is no GitHub release
-or tag yet.
+[issuelore.vercel.app](https://issuelore.vercel.app).
 
 ## Release
 

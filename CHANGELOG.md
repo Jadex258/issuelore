@@ -1,11 +1,11 @@
 # Changelog
 
 Notable changes are recorded here. The format follows Keep a Changelog and the
-project uses Semantic Versioning. No version has been released.
+project uses Semantic Versioning.
 
-## [0.1.0] - Unreleased
+## [0.1.0]
 
-The first version notes. No tag or GitHub release exists yet.
+Version 0.1.0 notes.
 
 ### Added
 
